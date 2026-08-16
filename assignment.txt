@@ -104,3 +104,6 @@ infra preq:
   c. jenkins file applicaiton deployment
 
 2. create a jenkins pipeline which will build your image and push it on the ecr
+
+
+3. explore and study about different types of networking in docker
