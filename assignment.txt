@@ -89,3 +89,18 @@ assignment docker
 1. try to look for different commands in docker file and try to implement them and see the difference
 
 2. try docker cheat sheet commands: https://www.docker.com/resources/cli-cheat-sheet/
+
+
+
+16th august
+assignment docker and pipeline
+infra preq:
+1. create ecr using terraform
+2. run the terraform code using jenkins pipeline infra deployment
+
+1. create below files
+  a. docker file(multistage)
+  b. java sample code
+  c. jenkins file applicaiton deployment
+
+2. create a jenkins pipeline which will build your image and push it on the ecr
