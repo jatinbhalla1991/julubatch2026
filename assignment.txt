@@ -107,3 +107,26 @@ infra preq:
 
 
 3. explore and study about different types of networking in docker
+
+
+
+
+final assignment project
+1. jenkins
+2. aws
+3. terraform
+4. terragrunt(optional)
+5. eks
+6. ecr
+7. github repo
+8. helm (optional)
+
+
+create a ecommerce project using frontend , backend, database
+
+1. create a sample code for frontend and beckend and store in repo
+2. create terraform and terragrunt code and store in repo
+3. create jenkins pipeline and everything should be automated
+(try to include sonarcloud for code scanning or synk)
+4. after creating infra try to deploy your code on the ekd cluster 
+but use blue green deployment strategy and explore how wil you handle it using automation
